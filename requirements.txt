@@ -1,0 +1,9 @@
+numpy
+opencv-python
+mediapipe
+torch
+torchvision
+tqdm
+scikit-learn
+matplotlib
+pyrealsense2
